@@ -6,7 +6,7 @@ require (
 	github.com/olekukonko/tablewriter v1.1.5
 	github.com/pkg/errors v0.9.1
 	github.com/projectdiscovery/nuclei/v3 v3.11.2-0.20261119130221-2e587bc5e5ec
-	github.com/projectdiscovery/utils v0.12.2
+	github.com/projectdiscovery/utils v0.12.3
 	gopkg.in/yaml.v2 v2.4.0
 )
 
@@ -94,18 +94,18 @@ require (
 	github.com/power-devops/perfstat v0.0.0-20240221224432-82ca36839d55 // indirect
 	github.com/projectdiscovery/blackrock v0.0.4 // indirect
 	github.com/projectdiscovery/cdncheck v1.4.0 // indirect
-	github.com/projectdiscovery/fastdialer v0.6.7 // indirect
+	github.com/projectdiscovery/fastdialer v0.6.8 // indirect
 	github.com/projectdiscovery/gcache v0.0.0-20241015120333-12546c6e3f4c // indirect
 	github.com/projectdiscovery/goflags v0.2.1 // indirect
-	github.com/projectdiscovery/gologger v1.1.79 // indirect
-	github.com/projectdiscovery/hmap v0.0.108 // indirect
+	github.com/projectdiscovery/gologger v1.1.80 // indirect
+	github.com/projectdiscovery/hmap v0.0.109 // indirect
 	github.com/projectdiscovery/httpx v1.12.0 // indirect
 	github.com/projectdiscovery/machineid v0.0.0-20250715113114-c77eb3567582 // indirect
-	github.com/projectdiscovery/networkpolicy v0.1.62 // indirect
+	github.com/projectdiscovery/networkpolicy v0.1.63 // indirect
 	github.com/projectdiscovery/ratelimit v0.0.95 // indirect
 	github.com/projectdiscovery/rawhttp v0.3.1 // indirect
-	github.com/projectdiscovery/retryabledns v1.1.0 // indirect
-	github.com/projectdiscovery/retryablehttp-go v1.3.39 // indirect
+	github.com/projectdiscovery/retryabledns v1.1.1 // indirect
+	github.com/projectdiscovery/retryablehttp-go v1.3.40 // indirect
 	github.com/projectdiscovery/tlsx v1.4.3-0.20261020052910-acb80c2c7c75 // indirect
 	github.com/projectdiscovery/useragent v0.0.110 // indirect
 	github.com/refraction-networking/utls v1.8.2 // indirect
@@ -141,7 +141,7 @@ require (
 	golang.org/x/net v0.62.0 // indirect
 	golang.org/x/oauth2 v0.36.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/term v0.48.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	golang.org/x/time v0.15.0 // indirect
